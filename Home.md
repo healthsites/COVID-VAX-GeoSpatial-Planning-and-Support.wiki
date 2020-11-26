@@ -12,6 +12,11 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs
 
 [Kanban board](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/projects/1)
 
+* Backlog - Potential data gaps
+* Ready - Confirmed data gaps
+* In progress - data gaps being addressed
+* Done
+
 # Useful links
 * MapAction Concept note: [Link](https://docs.google.com/document/d/16PIVWOd_6QqSkIAXNUwk8200SCSavAsflywAgE72coQ/edit)
 * [Scratchpad for geoinfo support for Covid-19 vaccine](https://docs.google.com/document/d/1xZcPGIYwuzYAjNO-hYQ4RsaBrB9bHVorejexTRy0l1s/edit#)
