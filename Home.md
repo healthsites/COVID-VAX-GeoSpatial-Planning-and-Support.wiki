@@ -3,7 +3,7 @@ This group has been established following conversations in [The MissingMaps](htt
 
 # Goal
 
-Coordinate, collaborate and anticipate geospatial data gaps/needs
+Coordinate, collaborate and anticipate geospatial data gaps/needs in support of COVID-VAX GeoSpatial Planning and Support
 
 # Objectives
 
