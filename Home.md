@@ -30,7 +30,7 @@ User stories defining data needs, assigned to stakeholders in the health cluster
 * Done
 
 # Useful links
-
+* [The Access to COVID-19 Tools (ACT) Accelerator](https://www.who.int/initiatives/act-accelerator)
 * MapAction Concept note: [Link](https://docs.google.com/document/d/16PIVWOd_6QqSkIAXNUwk8200SCSavAsflywAgE72coQ/edit)
 * [Healthsites OpenStreetMap baseline health facility data](https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete)
 * [Scratchpad for geoinfo support for Covid-19 vaccine](https://docs.google.com/document/d/1xZcPGIYwuzYAjNO-hYQ4RsaBrB9bHVorejexTRy0l1s/edit#)
