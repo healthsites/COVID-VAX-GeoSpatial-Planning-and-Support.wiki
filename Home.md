@@ -7,6 +7,14 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs
 # Objectives
 
 # User stories
+User stories that help us drive the development of the data where it is needed most.
+
+Structure: As a <……….> I would like to <……….> so that I can <……….>
+
+1. As an epidemiologist I need to know which health facilities have electricity so that I can plan a vaccination role out campaign.
+
+
+
 
 # Task coordination
 
