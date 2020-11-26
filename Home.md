@@ -22,6 +22,8 @@ Structure: As a <……….> I would like to <……….> so that I can <……�
 
 [Kanban board](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/projects/1)
 
+User stories defining data needs, assigned to stakeholders in the health cluster with access to the data.
+
 * Backlog - Potential data gaps
 * Ready - Confirmed data gaps
 * In progress - data gaps being addressed
