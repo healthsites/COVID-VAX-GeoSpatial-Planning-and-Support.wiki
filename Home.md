@@ -27,7 +27,9 @@ Structure: As a <……….> I would like to <……….> so that I can <……�
 * Done
 
 # Useful links
+
 * MapAction Concept note: [Link](https://docs.google.com/document/d/16PIVWOd_6QqSkIAXNUwk8200SCSavAsflywAgE72coQ/edit)
+* [Healthsites OpenStreetMap baseline health facility data](https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete)
 * [Scratchpad for geoinfo support for Covid-19 vaccine](https://docs.google.com/document/d/1xZcPGIYwuzYAjNO-hYQ4RsaBrB9bHVorejexTRy0l1s/edit#)
 * [Healthsites roadmap](https://github.com/healthsites/healthsites/wiki/Healthsites-roadmap)
 * [OSM Emergency Health attributes](https://github.com/healthsites/healthsites/wiki/Senegal--Emergency-health-data-campaign)
