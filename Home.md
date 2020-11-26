@@ -1,5 +1,6 @@
 # Introduction
 
+
 # Goal
 
 Coordinate, collaborate and anticipate geospatial data gaps/needs
