@@ -12,7 +12,8 @@ User stories that help us drive the development of the data where it is needed m
 
 Structure: As a <……….> I would like to <……….> so that I can <……….>
 
-1. As an epidemiologist I need to know which health facilities have electricity so that I can plan a vaccination role out campaign.
+1. As an epidemiologist in the Kedougou region, Senegal I need to know which health facilities have electricity so that I can plan a vaccination role out campaign.
+
 
 
 
