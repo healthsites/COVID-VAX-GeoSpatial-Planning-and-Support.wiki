@@ -12,11 +12,11 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 # COVID-19 Projections
 
-* Afghanistan
-* Iraq
-* Somalia
-* South Sudan
-* Sudan
+* [Afghanistan](https://drive.google.com/file/d/1j25h87d7VVEuIxCreGIe0VmyGMRv52pb/view?usp=sharing)
+* [Iraq](https://drive.google.com/file/d/1ubKo-83g-bXkSxAQMPphR66KmRZyI6dr/view?usp=sharing)
+* [Somalia](https://drive.google.com/file/d/1sbbBfJKjPychRW6fh0OWsFXBsLUxEtvH/view?usp=sharing)
+* [South Sudan](https://drive.google.com/file/d/13T08yFjDhVU4FrrJVh9WDf_6welg96eN/view?usp=sharing)
+* [Sudan](https://drive.google.com/file/d/1byiJxvhRjf7esEUouhUiOioi0Efteuk2/view?usp=sharing)
 
 # User stories
 User stories that help us drive the development of the data where it is needed most.
