@@ -27,17 +27,6 @@ Structure: As a <……….> I would like to <……….> so that I can <……�
 
 
 
-# Data
-
-## WorldPop
-[https://dataverse.harvard.edu/dataverse/WorldPop#](https://dataverse.harvard.edu/dataverse/WorldPop#:~:text=WorldPop%20Dataverse&text=This%20Dataverse%20contains%20peer%2Dreviewed,Latin%20America%20and%20the%20Caribbean.)
-
-
-## Healthsites.io API
-https://github.com/healthsites/healthsites/wiki/API
-
-## The Humanitarian Data Exchange
-https://data.humdata.org/
 
 
 # Task coordination
@@ -50,6 +39,19 @@ User stories defining data needs, assigned to stakeholders in the health cluster
 * Ready - Confirmed data gaps
 * In progress - data gaps being addressed
 * Done
+
+# Data
+
+## WorldPop
+[https://dataverse.harvard.edu/dataverse/WorldPop#](https://dataverse.harvard.edu/dataverse/WorldPop#:~:text=WorldPop%20Dataverse&text=This%20Dataverse%20contains%20peer%2Dreviewed,Latin%20America%20and%20the%20Caribbean.)
+
+
+## Healthsites.io API
+https://github.com/healthsites/healthsites/wiki/API
+
+## The Humanitarian Data Exchange
+https://data.humdata.org/
+
 
 # Useful links
 * [Meeting report: Developing a Strategic Agenda around Outbreak and Humanitarian Data Collection and Analytics](https://drive.google.com/file/d/1-Jzu_QWqs3wlazt7E3rVa30fA1PRk6co/view?usp=sharing)
