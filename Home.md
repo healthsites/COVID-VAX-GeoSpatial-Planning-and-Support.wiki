@@ -54,6 +54,7 @@ https://data.humdata.org/
 
 
 # Useful links
+* [INFORM Covid-19 Warning](https://drmkc.jrc.ec.europa.eu/inform-index/INFORM-Covid-19/INFORM-Covid-19-Warning-beta-version)
 * [Meeting report: Developing a Strategic Agenda around Outbreak and Humanitarian Data Collection and Analytics](https://drive.google.com/file/d/1-Jzu_QWqs3wlazt7E3rVa30fA1PRk6co/view?usp=sharing)
 * [The Access to COVID-19 Tools (ACT) Accelerator](https://www.who.int/initiatives/act-accelerator)
 * MapAction Concept note: [Link](https://docs.google.com/document/d/16PIVWOd_6QqSkIAXNUwk8200SCSavAsflywAgE72coQ/edit)
