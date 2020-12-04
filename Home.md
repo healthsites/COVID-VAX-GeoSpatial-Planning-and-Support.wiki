@@ -7,6 +7,17 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 # Objectives
 
+* Identify populations that are at risk of not receiving the vaccination at the right time
+
+
+# COVID-19 Projections
+
+* Afghanistan
+* Iraq
+* Somalia
+* South Sudan
+* Sudan
+
 # User stories
 User stories that help us drive the development of the data where it is needed most.
 
