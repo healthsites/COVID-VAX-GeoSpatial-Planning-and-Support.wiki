@@ -74,3 +74,4 @@ https://data.humdata.org/
 * [Gavi](https://www.gavi.org/)
 * [COVAX](https://www.who.int/initiatives/act-accelerator/covax)
 * [WHO Guidance on Developing a National Deployment and Vaccination Planning for COVID-19 Vaccines](https://www.who.int/publications/i/item/WHO-2019-nCoV-Vaccine_deployment-2020.1 (date: 16 Nov 2020))
+* [https://forum.communityhealthtoolkit.org/](communityhealthtoolkit.org)
