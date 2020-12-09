@@ -57,6 +57,7 @@ User stories defining data needs, assigned to stakeholders in the health cluster
 
 ## WorldPop
 [https://dataverse.harvard.edu/dataverse/WorldPop#](https://dataverse.harvard.edu/dataverse/WorldPop#:~:text=WorldPop%20Dataverse&text=This%20Dataverse%20contains%20peer%2Dreviewed,Latin%20America%20and%20the%20Caribbean.)
+https://data.humdata.org/dataset/worldpop-population-density-for-senegal
 
 
 ## Healthsites.io API
