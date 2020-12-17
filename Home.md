@@ -91,4 +91,4 @@ https://data.humdata.org/
 FINAL REPORT 6 February 2017](https://drive.google.com/file/d/0B5CAbAqCEH-VclFWNENlYjZrVFE/view?usp=sharing)
 * [Epidemic Intelligence from Open Sources - EIOS](https://www.who.int/initiatives/eios)
 * [data.worldbank.org/](https://data.worldbank.org/)
-* [hdataforgood.fb.com](https://dataforgood.fb.com/)
+* [dataforgood.fb.com](https://dataforgood.fb.com/)
