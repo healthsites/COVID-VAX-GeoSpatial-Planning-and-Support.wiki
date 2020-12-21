@@ -1,6 +1,11 @@
 # Introduction
 This group has been established following conversations in [The MissingMaps](https://www.missingmaps.org/)
 
+The prospect of global Covid19 vaccine deployment will require an unprecedented logistical operation and prioritisation of people in need, both of which will depend on a range of geographic data and analysis. While most countries will have sufficient national capacity for this undertaking, we anticipate significant gaps in geographic data and planning capacity in areas where state institutions are weak or absent. 
+
+Anticipating such needs, agencies specialising in humanitarian mapping and information management have formed a working group to support vaccine delivery. The aim is to provide expertise in a coordinated way and to act as a geographic information focal point for agencies delivering Covid vaccination programmes, notably national ministries of health, UNICEF, WHO, and partner organisations.
+
+
 # Goal
 
 Coordinate, collaborate and anticipate geospatial data gaps/needs in support of COVID-VAX GeoSpatial Planning and Support
