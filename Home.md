@@ -19,6 +19,10 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 https://fts.unocha.org/
 
+# Coronavirus (COVID-19) vaccinations
+
+[Tracking COVID-19 vaccination rates](https://ourworldindata.org/covid-vaccinations)
+
 ## Humanitarian Response Plan (HRP)
 
 * [Afghanistan](https://drive.google.com/file/d/1j25h87d7VVEuIxCreGIe0VmyGMRv52pb/view?usp=sharing)
