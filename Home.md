@@ -22,6 +22,7 @@ https://fts.unocha.org/
 # Coronavirus (COVID-19) vaccinations
 
 [Tracking COVID-19 vaccination rates](https://ourworldindata.org/covid-vaccinations)
+[WHO-SAGE-values-framework---COVID-19-vaccination](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/wiki/WHO-SAGE-values-framework---COVID-19-vaccination)
 
 ## Humanitarian Response Plan (HRP)
 
