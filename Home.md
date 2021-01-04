@@ -94,7 +94,7 @@ https://data.humdata.org/
 * [DHIS2](https://www.dhis2.org/)
 * [Center for Disease Control](https://coronavirus-resources.esri.com/pages/vaccine#step-one)
 * [Gavi](https://www.gavi.org/)
-* [COVAX](https://www.who.int/initiatives/act-accelerator/covax)
+* [COVAX: Working for global equitable access to COVID-19 vaccines](https://www.who.int/initiatives/act-accelerator/covax)
 * [WHO Guidance on Developing a National Deployment and Vaccination Planning for COVID-19 Vaccines](https://www.who.int/publications/i/item/WHO-2019-nCoV-Vaccine_deployment-2020.1 (date: 16 Nov 2020))
 * [communityhealthtoolkit.org](https://forum.communityhealthtoolkit.org/)
 * [https://andysouth.shinyapps.io/healthsites_viewer/](https://andysouth.shinyapps.io/healthsites_viewer/) - This app allows detailed comparison to inform pandemic response and allow improvement.
