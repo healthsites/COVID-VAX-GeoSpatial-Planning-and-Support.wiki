@@ -43,7 +43,7 @@ https://fts.unocha.org/
 https://gho.unocha.org/
 
 # User stories
-User stories that help us drive the development of the data where it is needed most.
+User stories that help us drive the development of the data where it is needed most. 
 
 Structure: As a <……….> I would like to <……….> so that I can <……….>
 
