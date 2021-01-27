@@ -24,9 +24,8 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 # Coronavirus (COVID-19) vaccinations
 
-[Tracking COVID-19 vaccination rates](https://ourworldindata.org/covid-vaccinations)
-
-[WHO-SAGE-values-framework---COVID-19-vaccination](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/wiki/WHO-SAGE-values-framework---COVID-19-vaccination)
+* [Tracking COVID-19 vaccination rates](https://ourworldindata.org/covid-vaccinations)
+* [WHO-SAGE-values-framework---COVID-19-vaccination](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/wiki/WHO-SAGE-values-framework---COVID-19-vaccination)
 
 ## Humanitarian Response Plan (HRP)
 
@@ -39,9 +38,9 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 ## Global Humanitarian Overview 2021
 
-In 2021, 235 million people will need humanitarian assistance and protection.
+_In 2021, 235 million people will need humanitarian assistance and protection._
 
-This number has risen to 1 in 33 people worldwide - a significant increase from 1 in 45 at the launch of the Global Humanitarian Overview 2020, which was already the highest figure in decades. The UN and partner organizations aim to assist 160 million people most in need across 56 countries and will require a total of $35 billion to do so.
+_This number has risen to 1 in 33 people worldwide - a significant increase from 1 in 45 at the launch of the Global Humanitarian Overview 2020, which was already the highest figure in decades. The UN and partner organizations aim to assist 160 million people most in need across 56 countries and will require a total of 5 billion to do so._
 
 https://gho.unocha.org/
 
