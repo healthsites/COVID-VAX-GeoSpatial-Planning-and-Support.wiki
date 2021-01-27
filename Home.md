@@ -47,7 +47,7 @@ _This number has risen to 1 in 33 people worldwide - a significant increase from
 https://gho.unocha.org/
 
 # User stories
-Healthsites is driving the development of baseline health facility data with priority user stories. We are inviting input from both specialists in the field and citizens to establish priority user stories. Please get in contact if you have user stories to share.
+Healthsites is driving the development of baseline health facility data in OpenStreetMap with priority user stories. We are inviting input from both specialists in the field and citizens to establish priority user stories. Please get in contact if you have user stories to share.
 
 Structure: As a <……….> I would like to <……….> so that I can <……….>
 
