@@ -85,6 +85,7 @@ User stories defining data needs, assigned to stakeholders in the health cluster
 ## API's
 
 * https://github.com/healthsites/healthsites/wiki/API
+* https://www.worldpop.org/sdi/introapi
 
 ## The Humanitarian Data Exchange
 * https://data.humdata.org/organization/grid3
