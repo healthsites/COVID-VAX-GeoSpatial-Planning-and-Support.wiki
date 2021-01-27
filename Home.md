@@ -18,8 +18,8 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 # COVID-19 Projections
 
-[OCHA-Bucky: A COVID-19 Model To Inform Humanitarian Operations](https://centre.humdata.org/ocha-bucky-a-covid-19-model-to-inform-humanitarian-operations/)
-[Humanitarian aid contributions]9https://fts.unocha.org/0
+* [OCHA-Bucky: A COVID-19 Model To Inform Humanitarian Operations](https://centre.humdata.org/ocha-bucky-a-covid-19-model-to-inform-humanitarian-operations/)
+* [Humanitarian aid contributions](https://fts.unocha.org/)
 
 
 # Coronavirus (COVID-19) vaccinations
