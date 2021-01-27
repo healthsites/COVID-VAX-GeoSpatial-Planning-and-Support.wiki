@@ -78,7 +78,11 @@ User stories defining data needs, assigned to stakeholders in the health cluster
 * https://dataverse.harvard.edu/dataverse/WorldPop
 * https://data.humdata.org/dataset/worldpop-population-density-for-senegal
 * https://www.portal.worldpop.org/
+
+## World bank
 * [data.worldbank.org/](https://data.worldbank.org/)
+
+## Facebook data for good
 * [dataforgood.fb.com](https://dataforgood.fb.com/)
 
 
