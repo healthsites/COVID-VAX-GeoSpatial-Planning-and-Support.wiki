@@ -22,6 +22,7 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 * [OCHA-Bucky: A COVID-19 Model To Inform Humanitarian Operations](https://centre.humdata.org/ocha-bucky-a-covid-19-model-to-inform-humanitarian-operations/)
 * [Humanitarian aid contributions](https://fts.unocha.org/)
 * [Epidemic Intelligence from Open Sources - EIOS](https://www.who.int/initiatives/eios)
+* [OXFORD COVID-19 Government Response Stringency index](https://data.humdata.org/dataset/oxford-covid-19-government-response-tracker)
 
 
 # Coronavirus (COVID-19) vaccinations
