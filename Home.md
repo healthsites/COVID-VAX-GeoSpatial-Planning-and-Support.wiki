@@ -5,7 +5,8 @@ The prospect of global Covid19 vaccine deployment will require an unprecedented 
 
 Anticipating such needs, agencies specialising in humanitarian mapping and information management have formed a working group to support vaccine delivery. The aim is to provide expertise in a coordinated way and to act as a geographic information focal point for agencies delivering Covid vaccination programmes, notably national ministries of health, UNICEF, WHO, and partner organisations.
 
-[Slack group](covidvaccinegeo.slack.com)
+* [Slack group](covidvaccinegeo.slack.com)
+* [Concept note](https://docs.google.com/document/d/16PIVWOd_6QqSkIAXNUwk8200SCSavAsflywAgE72coQ/edit)
 
 # Goal
 
