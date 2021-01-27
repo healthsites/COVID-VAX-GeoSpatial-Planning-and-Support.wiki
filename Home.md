@@ -51,10 +51,10 @@ Healthsites is driving the development of baseline health facility data in OpenS
 
 Structure: As a <……….> I would like to <……….> so that I can <……….>
 
-* As an epidemiologist in the Kedougou region, Senegal I need to know which health facilities have electricity so that I can plan a vaccination role out campaign.
-* As an epidemiologist I want to know the number of hospital beds at a health facility so that I can assess the capacity to manage a disease outbreak event.
-* As a pregnant mom preparing for birth I would like to visit a facility with an ultrasound so that I can give my baby the best care possible.
-* As a citizen responding to a road accident I want to know where the nearest emergency facility is so that I can take the person I’m helping to the right facility
+* As an epidemiologist in the Kedougou region, Senegal I need to know **which health facilities have electricity** so that I can plan a vaccination role out campaign.
+* As an epidemiologist I want to know the **number of hospital beds** at a health facility so that I can assess the capacity to manage a disease outbreak event.
+* As a pregnant mom preparing for birth I would like to visit a **facility with an ultrasound** so that I can give my baby the best care possible.
+* As a citizen responding to a road accident I want to know where the **nearest emergency facility** is so that I can take the person I’m helping to the right facility
 
 
 Read more..[Emergency Health data](https://github.com/healthsites/emergency-health-data/wiki)
