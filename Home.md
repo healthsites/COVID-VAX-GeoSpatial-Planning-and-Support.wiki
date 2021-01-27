@@ -16,8 +16,9 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 * Identify populations that are at risk of not receiving the vaccination at the right time
 
 
-# COVID-19 Projections
+# Country profiles COVID-19 Projections
 
+* [Country profiles](https://www.who.int/countries)
 * [OCHA-Bucky: A COVID-19 Model To Inform Humanitarian Operations](https://centre.humdata.org/ocha-bucky-a-covid-19-model-to-inform-humanitarian-operations/)
 * [Humanitarian aid contributions](https://fts.unocha.org/)
 * [Epidemic Intelligence from Open Sources - EIOS](https://www.who.int/initiatives/eios)
