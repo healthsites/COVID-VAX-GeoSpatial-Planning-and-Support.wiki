@@ -18,7 +18,9 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 # COVID-19 Projections
 
-https://fts.unocha.org/
+[OCHA-Bucky: A COVID-19 Model To Inform Humanitarian Operations](https://centre.humdata.org/ocha-bucky-a-covid-19-model-to-inform-humanitarian-operations/)
+[Humanitarian aid contributions]9https://fts.unocha.org/0
+
 
 # Coronavirus (COVID-19) vaccinations
 
@@ -37,21 +39,24 @@ https://fts.unocha.org/
 
 ## Global Humanitarian Overview 2021
 
-* Yemen
-* Ethiopia
-* DRC
-* 
+In 2021, 235 million people will need humanitarian assistance and protection.
+
+This number has risen to 1 in 33 people worldwide - a significant increase from 1 in 45 at the launch of the Global Humanitarian Overview 2020, which was already the highest figure in decades. The UN and partner organizations aim to assist 160 million people most in need across 56 countries and will require a total of $35 billion to do so.
+
 https://gho.unocha.org/
 
 # User stories
-User stories that help us drive the development of the data where it is needed most. 
+Healthsites is driving the development of baseline health facility data with priority user stories. We are inviting input from both specialists in the field and citizens to establish priority user stories. Please get in contact if you have user stories to share.
 
 Structure: As a <……….> I would like to <……….> so that I can <……….>
 
-1. As an epidemiologist in the Kedougou region, Senegal I need to know which health facilities have electricity so that I can plan a vaccination role out campaign.
+* As an epidemiologist in the Kedougou region, Senegal I need to know which health facilities have electricity so that I can plan a vaccination role out campaign.
+* As an epidemiologist I want to know the number of hospital beds at a health facility so that I can assess the capacity to manage a disease outbreak event.
+* As a pregnant mom preparing for birth I would like to visit a facility with an ultrasound so that I can give my baby the best care possible.
+* As a citizen responding to a road accident I want to know where the nearest emergency facility is so that I can take the person I’m helping to the right facility
 
 
-
+Read more..[Emergency Health data](https://github.com/healthsites/emergency-health-data/wiki)
 
 
 # Task coordination
