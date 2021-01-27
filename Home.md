@@ -81,10 +81,11 @@ User stories defining data needs, assigned to stakeholders in the health cluster
 https://github.com/healthsites/healthsites/wiki/API
 
 ## The Humanitarian Data Exchange
-https://data.humdata.org/organization/grid3
-https://data.humdata.org/organization/healthsites
-https://data.humdata.org/organization/hot
-https://data.humdata.org/organization/worldpop
+* https://data.humdata.org/organization/grid3
+* https://data.humdata.org/organization/healthsites
+* https://data.humdata.org/organization/hera-humanitarian-emergency-response-africa
+* https://data.humdata.org/organization/hot
+* https://data.humdata.org/organization/worldpop
 
 
 # Useful links
