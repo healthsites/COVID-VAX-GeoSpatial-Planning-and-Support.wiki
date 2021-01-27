@@ -20,6 +20,7 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 * [OCHA-Bucky: A COVID-19 Model To Inform Humanitarian Operations](https://centre.humdata.org/ocha-bucky-a-covid-19-model-to-inform-humanitarian-operations/)
 * [Humanitarian aid contributions](https://fts.unocha.org/)
+* [Epidemic Intelligence from Open Sources - EIOS](https://www.who.int/initiatives/eios)
 
 
 # Coronavirus (COVID-19) vaccinations
@@ -75,10 +76,13 @@ User stories defining data needs, assigned to stakeholders in the health cluster
 * https://dataverse.harvard.edu/dataverse/WorldPop
 * https://data.humdata.org/dataset/worldpop-population-density-for-senegal
 * https://www.portal.worldpop.org/
+* [data.worldbank.org/](https://data.worldbank.org/)
+* [dataforgood.fb.com](https://dataforgood.fb.com/)
 
 
-## Healthsites.io API
-https://github.com/healthsites/healthsites/wiki/API
+## API's
+
+* https://github.com/healthsites/healthsites/wiki/API
 
 ## The Humanitarian Data Exchange
 * https://data.humdata.org/organization/grid3
@@ -109,6 +113,4 @@ https://github.com/healthsites/healthsites/wiki/API
 * [https://andysouth.shinyapps.io/healthsites_viewer/](https://andysouth.shinyapps.io/healthsites_viewer/) - This app allows detailed comparison to inform pandemic response and allow improvement.
 * [Improving Vaccination Coverage and Reducing Inequities: Use of GIS in Immunization Programs
 FINAL REPORT 6 February 2017](https://drive.google.com/file/d/0B5CAbAqCEH-VclFWNENlYjZrVFE/view?usp=sharing)
-* [Epidemic Intelligence from Open Sources - EIOS](https://www.who.int/initiatives/eios)
-* [data.worldbank.org/](https://data.worldbank.org/)
-* [dataforgood.fb.com](https://dataforgood.fb.com/)
+
