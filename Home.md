@@ -31,13 +31,25 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 * [Tracking COVID-19 vaccination rates](https://ourworldindata.org/covid-vaccinations)
 * [WHO-SAGE-values-framework---COVID-19-vaccination](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/wiki/WHO-SAGE-values-framework---COVID-19-vaccination)
 
-## Humanitarian Response Plan (HRP)
+## Country list
 
-* [Afghanistan](https://drive.google.com/file/d/1j25h87d7VVEuIxCreGIe0VmyGMRv52pb/view?usp=sharing)
-* [Iraq](https://drive.google.com/file/d/1ubKo-83g-bXkSxAQMPphR66KmRZyI6dr/view?usp=sharing)
-* [Somalia](https://drive.google.com/file/d/1sbbBfJKjPychRW6fh0OWsFXBsLUxEtvH/view?usp=sharing)
-* [South Sudan](https://drive.google.com/file/d/13T08yFjDhVU4FrrJVh9WDf_6welg96eN/view?usp=sharing)
-* [Sudan](https://drive.google.com/file/d/1byiJxvhRjf7esEUouhUiOioi0Efteuk2/view?usp=sharing)
+* [Afghanistan](https://drive.google.com/file/d/1j25h87d7VVEuIxCreGIe0VmyGMRv52pb/view?usp=sharing)*
+* Bangladesh 
+* CAR 
+* Guinea
+* Guinea Bissau 
+* India 
+* [Iraq](https://drive.google.com/file/d/1ubKo-83g-bXkSxAQMPphR66KmRZyI6dr/view?usp=sharing)*
+* Kenya 
+* Mali 
+* Myanmar
+* Rwanda 
+* Solomon Islands 
+* [Somalia](https://drive.google.com/file/d/1sbbBfJKjPychRW6fh0OWsFXBsLUxEtvH/view?usp=sharing)*
+* [South Sudan](https://drive.google.com/file/d/13T08yFjDhVU4FrrJVh9WDf_6welg96eN/view?usp=sharing)*
+* [Sudan](https://drive.google.com/file/d/1byiJxvhRjf7esEUouhUiOioi0Efteuk2/view?usp=sharing)*
+
+Humanitarian Response Plan (HRP)*
 
 
 ## Global Humanitarian Overview 2021
