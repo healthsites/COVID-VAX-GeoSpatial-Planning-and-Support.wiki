@@ -22,7 +22,7 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 Please step forward and help establish the framework.
 
-# Task coordination
+## Task coordination
 
 [Kanban board](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/projects/1)
 
@@ -42,7 +42,7 @@ User stories defining data needs, assigned to stakeholders in the health cluster
 * [OXFORD COVID-19 Government Response Stringency index](https://data.humdata.org/dataset/oxford-covid-19-government-response-tracker)
 
 
-# Coronavirus (COVID-19) vaccinations
+## Coronavirus (COVID-19) vaccinations
 
 * [Tracking COVID-19 vaccination rates](https://ourworldindata.org/covid-vaccinations)
 * [WHO-SAGE-values-framework---COVID-19-vaccination](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/wiki/WHO-SAGE-values-framework---COVID-19-vaccination)
@@ -76,7 +76,9 @@ _This number has risen to 1 in 33 people worldwide - a significant increase from
 
 https://gho.unocha.org/
 
-# User stories
+# Human centered design
+
+## User stories
 Healthsites is driving the development of baseline health facility data in OpenStreetMap with priority user stories. We are inviting input from both specialists in the field and citizens to establish priority user stories. Please [get in contact](https://twitter.com/sharehealthdata) if you have user stories to share.
 
 Structure: As a <……….> I would like to <……….> so that I can <……….>
