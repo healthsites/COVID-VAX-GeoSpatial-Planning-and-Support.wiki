@@ -16,7 +16,8 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 * Identify populations that are at risk of not receiving the vaccination at the right time
 
-[Logical framework approach - under development](https://docs.google.com/document/d/1OW4F7G7DduAPSOBp-JMqhscUTx6QiGL9mEUhX-oMcBg/edit?usp=sharing)
+[Logical framework approach](https://docs.google.com/document/d/1OW4F7G7DduAPSOBp-JMqhscUTx6QiGL9mEUhX-oMcBg/edit?usp=sharing)
+
 Please step forward and help establish the framework.
 
 
