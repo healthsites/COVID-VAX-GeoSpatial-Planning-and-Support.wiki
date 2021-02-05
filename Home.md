@@ -12,16 +12,18 @@ Anticipating such needs, agencies specialising in humanitarian mapping and infor
 
 Coordinate, collaborate and anticipate geospatial data gaps/needs in support of COVID-VAX GeoSpatial Planning and Support
 
-# Objectives
+## Objectives
 
 * Identify populations that are at risk of not receiving the vaccination at the right time
+
+## Logical framework approach
 
 [Logical framework approach](https://docs.google.com/document/d/1OW4F7G7DduAPSOBp-JMqhscUTx6QiGL9mEUhX-oMcBg/edit?usp=sharing)
 
 Please step forward and help establish the framework.
 
 
-# Country profiles COVID-19 Projections
+## Country profiles COVID-19 Projections
 
 * [Country profiles](https://www.who.int/countries)
 * [OCHA-Bucky: A COVID-19 Model To Inform Humanitarian Operations](https://centre.humdata.org/ocha-bucky-a-covid-19-model-to-inform-humanitarian-operations/)
