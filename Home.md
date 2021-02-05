@@ -22,6 +22,16 @@ Coordinate, collaborate and anticipate geospatial data gaps/needs in support of 
 
 Please step forward and help establish the framework.
 
+# Task coordination
+
+[Kanban board](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/projects/1)
+
+User stories defining data needs, assigned to stakeholders in the health cluster with access to the data.
+
+* Backlog - Potential data gaps
+* Ready - Confirmed data gaps
+* In progress - data gaps being addressed
+* Done
 
 ## Country profiles COVID-19 Projections
 
@@ -80,16 +90,7 @@ Structure: As a <……….> I would like to <……….> so that I can <……�
 Read more..[Emergency Health data](https://github.com/healthsites/emergency-health-data/wiki)
 
 
-# Task coordination
 
-[Kanban board](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/projects/1)
-
-User stories defining data needs, assigned to stakeholders in the health cluster with access to the data.
-
-* Backlog - Potential data gaps
-* Ready - Confirmed data gaps
-* In progress - data gaps being addressed
-* Done
 
 # Data
 
