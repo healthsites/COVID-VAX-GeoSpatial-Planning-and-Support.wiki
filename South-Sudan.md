@@ -7,7 +7,7 @@
 * [International Household Survey Network](http://catalog.ihsn.org/catalog#_r=&collection=&country=241&dtype=5&from=1890&page=1&ps=%5B)
 * [Census 2008 - SSNBS](https://www.ssnbss.org/)
 * [UNICEF MICS 2010](https://data.unicef.org/country/ssd/)
-* [HealthSites.io South Sudan](https://healthsites.io/map?country=South%20Sudan)
+* [Healthsites.io South Sudan](https://healthsites.io/map?country=South%20Sudan)
 * [Healthsites:South Sudan on HDX](https://data.humdata.org/dataset/south-sudan-healthsites)
 * [GRID3 South Sudan](https://data.humdata.org/organization/grid3?q=South%20Sudan&ext_page_size=25)
 * [south-sudan-plans-to-conduct-population-survey](https://newsghana.com.gh/south-sudan-plans-to-conduct-population-survey/)
