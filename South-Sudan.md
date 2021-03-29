@@ -1,8 +1,8 @@
 
 
 # Data
-(South Sudan Health Service Functionality Dashboard)[https://southsudanhsf.shinyapps.io/hsf_dashboard/]
-South Sudan Health Cluster dashboard https://app.powerbi.com/view?r=eyJrIjoiMTYzNDQ3ZjQtZmE1Zi00MTUyLTk2YjYtM2NlZjJmOTM2ZDE2IiwidCI6ImY2ZjcwZjFiLTJhMmQtNGYzMC04NTJhLTY0YjhjZTBjMTlkNyIsImMiOjF9
+[South Sudan Health Service Functionality Dashboard](https://southsudanhsf.shinyapps.io/hsf_dashboard/]
+[South Sudan Health Cluster dashboard](https://app.powerbi.com/view?)r=eyJrIjoiMTYzNDQ3ZjQtZmE1Zi00MTUyLTk2YjYtM2NlZjJmOTM2ZDE2IiwidCI6ImY2ZjcwZjFiLTJhMmQtNGYzMC04NTJhLTY0YjhjZTBjMTlkNyIsImMiOjF9)
 International Household Survey Network http://catalog.ihsn.org/catalog#_r=&collection=&country=241&dtype=5&from=1890&page=1&ps=%5B
 Census 2008 - SSNBS - https://www.ssnbss.org/ 
 UNICEF MICS 2010 - https://data.unicef.org/country/ssd/ 
