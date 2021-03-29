@@ -49,21 +49,21 @@ User stories defining data needs, assigned to stakeholders in the health cluster
 
 ## Country list
 
-* [Afghanistan](https://drive.google.com/file/d/1j25h87d7VVEuIxCreGIe0VmyGMRv52pb/view?usp=sharing)*
+* Afghanistan
 * Bangladesh 
 * CAR 
 * Guinea
 * Guinea Bissau 
 * India 
-* [Iraq](https://drive.google.com/file/d/1ubKo-83g-bXkSxAQMPphR66KmRZyI6dr/view?usp=sharing)*
+* Iraq
 * Kenya 
 * Mali 
 * Myanmar
 * Rwanda 
 * Solomon Islands 
-* [Somalia](https://drive.google.com/file/d/1sbbBfJKjPychRW6fh0OWsFXBsLUxEtvH/view?usp=sharing)*
-* [South Sudan](https://drive.google.com/file/d/13T08yFjDhVU4FrrJVh9WDf_6welg96eN/view?usp=sharing)*
-* [Sudan](https://drive.google.com/file/d/1byiJxvhRjf7esEUouhUiOioi0Efteuk2/view?usp=sharing)*
+* Somalia
+* [South Sudan](https://github.com/healthsites/COVID-VAX-GeoSpatial-Planning-and-Support/wiki/South-Sudan)
+* Sudan
 
 Humanitarian Response Plan (HRP)*
 
