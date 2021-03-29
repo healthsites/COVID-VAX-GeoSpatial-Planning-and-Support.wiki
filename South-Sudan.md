@@ -7,10 +7,11 @@
 * [International Household Survey Network](http://catalog.ihsn.org/catalog#_r=&collection=&country=241&dtype=5&from=1890&page=1&ps=%5B)
 * [Census 2008 - SSNBS](https://www.ssnbss.org/)
 * [UNICEF MICS 2010](https://data.unicef.org/country/ssd/)
-* [HealthSites 429 locations](https://healthsites.io/map?country=South%20Sudan)
-* [GRID3] 
+* [HealthSites.io South Sudan](https://healthsites.io/map?country=South%20Sudan)
+* [Healthsites:South Sudan on HDX](https://data.humdata.org/dataset/south-sudan-healthsites)
+* [GRID3 South Sudan](https://data.humdata.org/organization/grid3?q=South%20Sudan&ext_page_size=25)
 * [south-sudan-plans-to-conduct-population-survey](https://newsghana.com.gh/south-sudan-plans-to-conduct-population-survey/)
-* [HDX data](https://data.humdata.org/group/ssd)
+* [HDX South Sudan data grid](https://data.humdata.org/group/ssd)
 * [south-sudan-administrative-levels-0-2-2020-population-estimates](https://data.humdata.org/dataset/south-sudan-administrative-levels-0-2-2020-population-estimates)
 * [MoH] - 2889 facility locations available 
 * [Health catchment areas project] - https://github.com/healthsites/healthsites/wiki/Health-catchment-areas
