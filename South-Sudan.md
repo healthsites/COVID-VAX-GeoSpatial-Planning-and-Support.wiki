@@ -1,6 +1,6 @@
 # Situation reports
 
-* [OCHA - COVID-19 Projections: South Sudan](https://drive.google.com/file/d/13T08yFjDhVU4FrrJVh9WDf_6welg96eN/view?usp=sharing)
+* [OCHA - COVID-19 Projections: South Sudan - Report Date: 16 Nov 2020](https://drive.google.com/file/d/13T08yFjDhVU4FrrJVh9WDf_6welg96eN/view?usp=sharing)
 * [SSD MoH logistics info :](https://moh.gov.ss/logistics.php)
 * [Socioeconomic Assessment of the Impacts and Implications of COVID-19 in South Sudan - see p41 Recommendations for an inclusive, participatory and unifying COVID-19 response:](https://datapopalliance.org/wp-content/uploads/2021/03/COVID-19_South-Sudan-2020-web.pdf)
 
